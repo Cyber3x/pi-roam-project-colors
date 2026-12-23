@@ -21,7 +21,13 @@ Coming soon to npm. Once it is published:
 pi-roam plugin install npm:pi-roam-project-colors
 ```
 
-Or **Add plugin** on the Plugins page, with `npm:pi-roam-project-colors`. Needs Pi Roam 1.10 or newer.
+Or from source, the latest commit on GitHub:
+
+```sh
+pi-roam plugin install git:github.com/Cyber3x/pi-roam-project-colors
+```
+
+Either also goes in **Add plugin** on the Plugins page: the part after `install`. Needs Pi Roam 1.10 or newer.
 
 ## After a Pi Roam update
 
